@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "judul": "jalan rusal",
+        "lokasi": "cikarang",
+        "kategori": "Jalan rusak",
+        "keterangan": "udah lama ga di benerin",
+        "status": "Diproses",
+        "tanggal": "2026-12-09 21:01:33"
+    },
+    {
+        "id": 2,
+        "judul": "jalan berlubang",
+        "lokasi": "jalan raya kota",
+        "kategori": "Jalan rusak",
+        "keterangan": "rusak parah",
+        "status": "Diproses",
+        "tanggal": "2026-12-14 12:39:29"
+    }
+]
